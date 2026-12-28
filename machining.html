@@ -431,6 +431,23 @@ html{scroll-padding-top:78px}.mainnav .wbnav{display:flex;align-items:center;gap
 @media(max-width:450px){.mainnav .brand b{display:none}.mainnav .brand strong{border:none;padding:0}.optical h2{font-size:24px}.optical p{padding:0 15px}.wb-top small{font-size:10px}}
 
 #downloads.wb-dark{background:#0a0c10;color:#f6f7fa}
+.wb-path{background:#0c111a;color:#f4f7fc;padding:clamp(56px,7vw,106px) 0}
+.wb-pathhead{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;flex-wrap:wrap}
+.wb-path .wb-over{color:#a1b6d9}.wb-path h2{font-size:clamp(28px,3.4vw,50px);letter-spacing:-.036em;color:inherit;line-height:1.3;margin:13px 0 0}
+.wb-pathhead a{font-size:15px;color:#abcafa;padding-bottom:6px}.wb-pathhead a:hover{text-decoration:underline}
+.wb-path ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:4%;padding:0;margin:52px 0}
+.wb-path li{border-top:1px solid #354258;padding-top:21px}
+.wb-path li b{font:500 16px/1.2 ui-monospace,monospace;color:#81b5ff}
+.wb-path h3{font-size:clamp(21px,1.75vw,27px);margin:20px 0 10px;color:inherit;font-weight:600}
+.wb-path p{font-size:16px;line-height:1.8;color:#bac5d6;margin:0;letter-spacing:0}
+.wb-path .wb-policy{border-top:1px solid #354258;padding:26px 0 0;display:flex;align-items:baseline;gap:26px}
+.wb-policy strong{flex-shrink:0;font-weight:600}
+@media(max-width:850px){.wb-path ol{grid-template-columns:1fr 1fr;gap:28px;margin:32px 0}.wb-path .wb-policy{display:grid;gap:9px}}
+@media(max-width:550px){.wb-path ol{grid-template-columns:1fr;gap:22px}.wb-path h3{display:inline;margin-left:16px;font-size:19px}.wb-path li p{margin-top:8px}.wb-path p{font-size:15px}.wb-path li{padding-top:16px}}
+.wb-section h2,.wb-path h2,.wb-intro h2{text-wrap:balance}
+.wb-path p,.wb-section .lead{text-wrap:pretty}
+@media (min-width:901px){.wb-choices .wb-option p{flex:1 0 auto}}
+@media (max-width:540px){.wb-section h2,.wb-intro h2{font-size:clamp(22px,6.7vw,30px)}.wb-path h2{font-size:clamp(23px,6.9vw,28px)}}
 </style></head>
 <body id="top">
 <a class="skip" href="#content">跳至行业应用</a>
