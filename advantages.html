@@ -61,17 +61,17 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 <main>
 <section class="hero"><div class="wrap">
 <div><div class="eyebrow">产品优势　/　DIGIVISION</div>
-<h1>模型定位缺陷，<br><span>大模型辅助复判。</span></h1>
-<p>这处深色圆斑是凹坑，还是反光？先用专用模型圈出疑点，再让本机的 Qwen3-VL 对照良品描述差异。工程师结合原图和拍摄条件复核，检测原判始终保留。</p>
+<h1>本机定位缺陷，<br><span>云端辅助复判。</span></h1>
+<p>同一位置，良品没有这圈亮边。工作台保留本机 NG 原判，云端模型描述两图差异，建议固定光源、调整曝光复拍。工程师据此检查实物，再决定是否补样。</p>
 <div class="cta"><a class="primary" href="index.html#downloads">下载工作台　↓</a><a href="manual.html#p17">启用 AI 复判　›</a></div>
 </div>
 <figure class="demo">
-<a href="guide-images/715664b6e9dd5930.png" target="_blank" rel="noopener" aria-label="放大查看多模态辅助复判"><img src="guide-images/715664b6e9dd5930.png" alt="合成环件的同位置良品、检测框与四组阈值复测结果"></a>
+<a href="guide-images/e253f94c4f20041f.png" target="_blank" rel="noopener" aria-label="放大查看多模态辅助复判"><img src="guide-images/e253f94c4f20041f.png" alt="合成环件的同位置良品、检测框与四组阈值复测结果"></a>
 <figcaption>AI 复判 · 合成样件 67<a href="manual.html#p18">读懂复判报告　›</a></figcaption>
 </figure></div></section>
 <section class="evidence wrap">
 <div><div class="eyebrow">阈值复测　/　合成环件实测</div><h2>调高阈值，会漏掉什么？</h2>
-<p>6 件验证样本在四组阈值下的漏检与误报数相同。但这件新样品的检测框置信度是 23.8%，把阈值从 0.12 提至 0.27，就会过滤掉这个框。工程师可以先补充临界样本，再决定是否调整。</p></div>
+<p>四档阈值在 6 件验证样本上的漏检、误报数相同。再用原模型复测这件额外样品，阈值从 0.12 调到 0.27，检出框从 1 个变成 0 个。先保留原值，补充临界样件再决定。</p></div>
 <div class="scale"><div><b>0.12</b>原阈值</div><div><b>0.238</b>本件置信度</div><div><b>0.27</b>候选阈值</div></div></section>
 <section class="pack"><div class="wrap">
 <div class="packcopy"><div class="eyebrow">工艺包　/　PROCESS PACKAGE</div>
@@ -95,7 +95,7 @@ summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:n
 <figure class="display"><a href="guide-images/c187752ee377552d.png" target="_blank" rel="noopener"><img src="guide-images/c187752ee377552d.png" alt="异常复核 · 检查模型建议框"></a>
 <figcaption><span aria-live="polite">异常复核 · 检查模型建议框</span><a href="guide-images/c187752ee377552d.png" target="_blank" rel="noopener">查看大图 ↗</a></figcaption></figure>
 </div></section>
-<p class="review-note wrap">首次复判需下载或导入约 1.55 GB 模型。图像在本机分析。无合适良品时仅查看待检图，缺少可用验证集时不提供阈值比较。AI 建议由人工确认，不自动修改工艺。</p>
+<p class="review-note wrap">客户使用自己的 OpenAI API 密钥启用 GPT-5.4 mini，费用由客户项目承担。确认后才发送预览中的图像与指标。云端意见供人工核实，不改变检测原判和工艺。断网时本机检测、人工复核与阈值复测仍可用。</p>
 <div class="resources wrap" id="selection"><b>选型资料</b><span>按缺陷定位、模型部署、工艺交付等七项指标对比</span><a href="compare.html">查看软件对比　›</a></div>
 </main>
 <footer><div class="wrap foot"><strong>鼎捷数智 · DigiVision</strong>
